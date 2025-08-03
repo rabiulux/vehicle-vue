@@ -1,0 +1,12 @@
+laravel new vehicle-vue
+vue
+laravel
+0 for pest
+yes
+
+cd vehicle-vue
+code .
+
+changle sqlite to mysql
+
+php artisan migrate
